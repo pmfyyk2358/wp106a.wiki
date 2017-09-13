@@ -1,1 +1,1 @@
-* [page 1](https://www.gitbook.com/book/ryanhanwu/how-to-ask-questions-the-smart-way/details)
+* [how to ask](https://www.gitbook.com/book/ryanhanwu/how-to-ask-questions-the-smart-way/details)
